@@ -1,0 +1,13 @@
+﻿{
+  "name": "团团宠物",
+  "short_name": "团团",
+  "description": "每日签到养宠物，陪伴你每一天",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fef3c7",
+  "theme_color": "#f59e0b",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
